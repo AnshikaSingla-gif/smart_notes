@@ -1,0 +1,121 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    min-height: 100vh;
+    background: #f0f2f8;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    padding: 16px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-brand img {
+    width: 30px;
+    filter: invert(28%) sepia(90%) saturate(800%) hue-rotate(240deg);
+}
+
+.nav-brand span {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.nav-user {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Dashboard */
+.dashboard {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.dashboard-header {
+    margin-bottom: 36px;
+}
+
+.dashboard-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+}
+
+.dashboard-header p {
+    font-size: 13px;
+    color: #9ca3af;
+    font-weight: 300;
+}
+
+/* Grid */
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px 20px;
+    text-align: center;
+    cursor: pointer;
+    border: 1.5px solid #e5e7eb;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(124,58,237,0.15);
+    background: linear-gradient(135deg, #7c3aed, #5b21b6);
+    border-color: transparent;
+}
+
+.card:hover h2 {
+    color: white;
+}
+
+.card:hover .card-icon {
+    filter: grayscale(0);
+    transform: scale(1.1);
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 14px;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.card h2 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    transition: color 0.2s;
+}
+
+@media (max-width: 600px) {
+    .navbar { padding: 14px 20px; }
+    .dashboard { padding: 30px 16px; }
+    .subject-grid { grid-template-columns: repeat(2, 1fr); }
+}

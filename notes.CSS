@@ -1,0 +1,126 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    min-height: 100vh;
+    background: #f0f2f8;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background: white;
+    padding: 16px 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-brand img {
+    width: 30px;
+    filter: invert(28%) sepia(90%) saturate(800%) hue-rotate(240deg);
+}
+
+.nav-brand span {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.back-btn {
+    font-size: 13px;
+    color: #7c3aed;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.back-btn:hover { opacity: 0.7; }
+
+.dashboard {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.dashboard-header {
+    margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+}
+
+.dashboard-header p {
+    font-size: 13px;
+    color: #9ca3af;
+    font-weight: 300;
+}
+
+button {
+    padding: 13px 32px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7c3aed, #5b21b6);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 14px rgba(124,58,237,0.35);
+    margin-bottom: 32px;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(124,58,237,0.45);
+}
+
+#notesBox {
+    background: white;
+    border-radius: 16px;
+    padding: 32px 36px;
+    border: 1.5px solid #e5e7eb;
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: none; }
+}
+
+#notesBox h3 {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #7c3aed;
+    margin-bottom: 14px;
+}
+
+#notesBox p {
+    font-size: 15px;
+    color: #374151;
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+@media (max-width: 600px) {
+    .navbar { padding: 14px 20px; }
+    .dashboard { padding: 30px 16px; }
+    #notesBox { padding: 24px 20px; }
+}
